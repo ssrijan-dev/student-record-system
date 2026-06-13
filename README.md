@@ -1,2 +1,13 @@
-# student-record-system
-It is an user-friendly menu-driver program for filing students marks in a simplest manner , It is great for filing test results instantly . It has got an Search feature . New versions will be updated asap 
+A user-friendly Python application for managing student records.
+
+Features:
+• Add student records
+• View all students
+• Search for a student by name
+• Simple menu-driven interface
+
+Future updates may include:
+• Update student records
+• Delete records
+• Calculate class averages and toppers
+• File-based data storage
